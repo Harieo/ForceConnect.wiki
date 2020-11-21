@@ -22,4 +22,4 @@ This section is for setting up your config file on your Spigot servers.
 | verbose | Whether the plugin should output detailed logs to console. | Boolean | 
 | failsafe | Whether to prevent players from connecting if there is a security error. | Boolean |
 | connection-refused-message | The message given to players if they are kicked by the plugin. | String |
-| hashing-algorithm | The `java.security` hashing algorithm used to hash the keys. | String |
+| hashing-algorithm | The `java.security` hashing algorithm which the BungeeCord server used to hash the key pair | String |
