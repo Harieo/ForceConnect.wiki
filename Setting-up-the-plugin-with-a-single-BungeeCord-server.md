@@ -24,4 +24,4 @@ _Please don't be alarmed_, this is intentional and will be fixed in the next sta
 
 # Handling Errors
 
-For a guide on how to handle things going wrong in setup or any other issues, please consult our guide on Handling Errors.
+For a guide on how to handle things going wrong in setup or any other issues, please consult our guide on [Handling Errors](https://github.com/Harieo/ForceConnect/wiki/Handling-errors).
