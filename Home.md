@@ -7,7 +7,7 @@ If you need more support, please don't hesitate to contact us via our Support Di
 * [Setting up the plugin with one BungeeCord server](https://github.com/Harieo/ForceConnect/wiki/Setting-up-the-plugin-with-a-Single-BungeeCord-server)
 * [Setting up the plugin with multiple BungeeCord servers](https://github.com/Harieo/ForceConnect/wiki/Setting-up-the-plugin-with-multiple-BungeeCord-servers)
 * [Configuring the plugin](https://github.com/Harieo/ForceConnect/wiki/Configuring-the-plugin)
-* Handling errors
+* [Handling errors](https://github.com/Harieo/ForceConnect/wiki/Handling-errors)
 
 ## Extra Support
 If you have any extra questions or just feel like talking to a human being, our developers are here to help via our Discord server.
