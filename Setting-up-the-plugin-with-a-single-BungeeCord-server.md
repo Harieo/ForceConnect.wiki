@@ -3,7 +3,7 @@
 This guide will show you how to setup ForceConnect in 5 simple steps.  
 Basic knowledge of server administration will be required but we'll make it as simple as possible!
 
-**Please Note:** This guide is for if you only have 1 BungeeCord server. If you have more than 1, please consult our guide on Setting up the Plugin with Multiple BungeeCord Servers.
+**Please Note:** This guide is for if you only have 1 BungeeCord server. If you have more than 1, please consult our guide on [Setting up the Plugin with Multiple BungeeCord Servers](https://github.com/Harieo/ForceConnect/wiki/Setting-up-the-plugin-with-multiple-BungeeCord-servers).
 
 # Installation Guide
 Please download a release of this plugin via our [releases page](https://github.com/Harieo/ForceConnect/releases). You will need the `ForceConnect-Bungee.jar` and `ForceConnect-Spigot.jar` files for setup.
