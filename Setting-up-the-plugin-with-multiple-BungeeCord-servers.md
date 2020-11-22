@@ -15,7 +15,7 @@ We call these `public_key` and `private_key` to make it obvious to you which is 
 Follow these steps to install onto your server:
 1. Install the `ForceConnect-Bungee.jar` onto **every BungeeCord server** in their `plugin` folders.
 
-2. Start **one** of your BungeeCord server to generate a key pair. Save both key files, you will need them.
+2. Start **one** of your BungeeCord server to generate a key pair. Save both key files, you will need them.  
 **Note**: You will find these files in the folder `plugins\ForceConnect` on the BungeeCord server.
 
 3. Start the remaining BungeeCord servers and allow them to generate key pairs (automated process).  
