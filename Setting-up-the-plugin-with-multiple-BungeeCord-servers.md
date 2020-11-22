@@ -22,7 +22,7 @@ Follow these steps to install onto your server:
 
 4. Once this happens, stop these BungeeCord server and delete their key pairs. **Do not delete the pair from the server in stage 2.**
 
-5. Copy the `private_key` file from the server in Stage 2 into the ForceConnect plugin folder on each of the stopped BungeeCord servers.
+5. Copy the `private_key` file from the server in Stage 2 into the ForceConnect plugin folder on each of the stopped BungeeCord servers.  
 **Note:** When these BungeeCord servers load, they'll all be loading the same private key which is what we want!
 
 6. Install `ForceConnect-Spigot.jar` on **every Spigot server** that you wish to protect. We recommend all of them to be effective.
