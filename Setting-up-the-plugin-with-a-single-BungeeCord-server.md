@@ -5,6 +5,8 @@ Basic knowledge of server administration will be required but we'll make it as s
 
 **Please Note:** This guide is for if you only have 1 BungeeCord server. If you have more than 1, please consult our guide on [Setting up the Plugin with Multiple BungeeCord Servers](https://github.com/Harieo/ForceConnect/wiki/Setting-up-the-plugin-with-multiple-BungeeCord-servers).
 
+**The latest version of ForceConnect only supports Java 17 so make sure to update.**
+
 # Installation Guide
 Please download a release of this plugin via our [releases page](https://github.com/Harieo/ForceConnect/releases). You will need the `ForceConnect-Bungee.jar` and `ForceConnect-Spigot.jar` files for setup.
 
