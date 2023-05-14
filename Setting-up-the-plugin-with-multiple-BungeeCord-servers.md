@@ -6,6 +6,8 @@ We'll try to keep things simple but this guide will assume you know what you're 
 
 **If you need more help**, please join our support Discord and we'll do our best!
 
+**The latest version of ForceConnect only supports Java 17 so make sure to update.**
+
 # Installation
 Please download a release of this plugin via our [releases page](https://github.com/Harieo/ForceConnect/releases). You will need the `ForceConnect-Bungee.jar` and `ForceConnect-Spigot.jar` files for setup.
 
